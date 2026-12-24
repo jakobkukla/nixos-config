@@ -1,6 +1,7 @@
 let
-  jakob = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHWojtiUPbNshRKobtKSdt2Cp0HdHPn4qqpSzALSZ1rv jakob@aztec";
-  users = [jakob];
+  jakob-agency = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDDFn4TTYzaegrBPjQOKyndUd2hKQEdpfcW44RBYWbY6 jakob@agency";
+  jakob-aztec = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHWojtiUPbNshRKobtKSdt2Cp0HdHPn4qqpSzALSZ1rv jakob@aztec";
+  users = [jakob-aztec jakob-agency];
 
   agency = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHPJzRyKXgxdnWnwXCIm3a6jV2ErTkde0TSTClam2V6N root@agency";
   aztec = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ2PyNHnOUfdYWB0oFjuRZQ98/2biKQVy1jt4+vEAmiT root@aztec";
